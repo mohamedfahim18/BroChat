@@ -151,6 +151,10 @@ The application can be tested by:
 
 The objective of BroChat is to demonstrate practical integration of a Large Language Model (LLM) API into a web application, including conversation history management, context handling, custom system instructions, and backend API development.
 
+## 🌐 Live Demo 
+
+https://brochat-hdso.onrender.com/
+
 ## 👨‍💻 Author
 
 **Mohamed Fahim U**
