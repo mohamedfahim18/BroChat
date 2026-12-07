@@ -1,164 +1,97 @@
 # BroChat 🤖
 ### A Friendly, Intelligent AI Chatbot
 
-BroChat is a friendly AI companion designed to make conversations smarter, easier, and more engaging. Powered by Google's Gemini API, BroChat can understand user messages, maintain conversation context, and provide helpful responses through a simple, interactive chat interface.
+BroChat is an AI chatbot powered by Google's Gemini API. It supports intelligent conversations, maintains chat history, and provides context-aware responses through a simple web interface.
 
 ## ✨ Features
 
-- **AI-Powered Conversations:** Get intelligent responses using Google's Gemini API.
-- **Multi-Turn Conversations:** BroChat remembers previous messages within the same conversation.
-- **Context Management:** Maintains recent conversation history to provide context-aware responses.
-- **Interactive Chat Interface:** Simple and user-friendly web interface.
-- **Error Handling:** Handles invalid inputs and API errors.
-- **Request Timeout:** Prevents requests from waiting indefinitely.
+- Gemini-powered AI responses
+- Multi-turn conversations with conversation history
+- Context management (retains the latest 10 messages)
+- Custom system instructions
+- Error handling and request timeout
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| HTML | Structure |
-| CSS | Styling |
-| JavaScript | Frontend functionality |
-| Node.js | Backend runtime |
-| Express.js | Backend server and API |
-| Google Gemini API | AI response generation |
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js
+- **AI:** Google Gemini API
 
 ## 📁 Project Structure
 
 ```text
 BroChat/
-│
 ├── public/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
-│
 ├── server/
 │   └── server.js
-│
-├── .env
 ├── .env.example
 ├── .gitignore
 ├── package.json
 └── README.md
 ```
 
-## 🚀 Getting Started
+## 🚀 Run Locally
 
-Follow these steps to run BroChat locally.
-
-### 1. Clone the Repository
-
+**1. Clone the repository**
 ```bash
-git clone https://github.com/YOUR_USERNAME/BroChat.git
-```
-
-### 2. Navigate to the Project Folder
-
-```bash
+git clone https://github.com/mohamedfahim18/BroChat.git
 cd BroChat
 ```
 
-### 3. Install Dependencies
-
+**2. Install dependencies**
 ```bash
 npm install
 ```
 
-### 4. Configure Environment Variables
+**3. Configure environment variables**
 
-Create a `.env` file in the root directory.
-
-Add your Gemini API key:
+Create a `.env` file in the root directory:
 
 ```env
-GOOGLE_API_KEY=your_gemini_api_key_here
+GOOGLE_API_KEY=your_gemini_api_key
 PORT=3000
 ```
 
-You can obtain an API key from [Google AI Studio](https://aistudio.google.com/).
+Get your API key from [Google AI Studio](https://aistudio.google.com/).
 
-### 5. Start the Server
-
+**4. Start the server**
 ```bash
 npm run dev
 ```
 
-### 6. Open BroChat
-
-Visit:
-
-```text
-http://localhost:3000
-```
-
-Start chatting with BroChat!
+**5. Open:** http://localhost:3000
 
 ## 🔌 API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
-| GET | `/` | Checks whether the backend is running |
-| POST | `/api/test` | Tests the Gemini API integration |
-| POST | `/api/chat` | Sends messages and maintains conversation history |
-
-### Example Chat Request
-
-```json
-{
-  "conversationId": "conversation123",
-  "message": "Hello, BroChat!"
-}
-```
-
-### Example Response
-
-```json
-{
-  "success": true,
-  "conversationId": "conversation123",
-  "reply": "Hello! How can I help you today?"
-}
-```
+| GET | `/` | Server health check |
+| POST | `/api/test` | Test Gemini API |
+| POST | `/api/chat` | Send messages and maintain conversation history |
 
 ## 🧠 Conversation Management
 
-BroChat maintains conversation history using a unique conversation ID.
-
-- Each conversation has its own message history.
-- Previous messages are included when generating new responses.
-- The latest 10 message objects are retained for context.
-- Conversation history is stored in server memory and resets when the server restarts.
+- Each conversation uses a unique ID.
+- Previous messages provide context for new responses.
+- The latest 10 message objects are retained.
+- History is stored in server memory and resets when the server restarts.
 
 ## 🔐 Security
 
 - API keys are stored in environment variables.
-- The `.env` file is excluded from Git using `.gitignore`.
-- Never upload your actual API key to GitHub.
-- Use `.env.example` as a template for environment configuration.
+- `.env` is excluded from Git using `.gitignore`.
+- Never commit your actual API key.
 
-## 🧪 Testing
+## 🌐 Live Demo
 
-The application can be tested by:
-
-1. Sending a message to BroChat.
-2. Asking follow-up questions.
-3. Providing personal information and checking whether BroChat remembers it within the conversation.
-4. Testing multiple consecutive messages.
-5. Checking how the application handles invalid inputs and API errors.
-
-## 🎯 Project Objective
-
-The objective of BroChat is to demonstrate practical integration of a Large Language Model (LLM) API into a web application, including conversation history management, context handling, custom system instructions, and backend API development.
-
-## 🌐 Live Demo 
-
-https://brochat-hdso.onrender.com/
+[BroChat – Try it here](https://brochat-hdso.onrender.com/)
 
 ## 👨‍💻 Author
 
-**Mohamed Fahim U**
-
+**Mohamed Fahim U**  
 B.Tech – Information Technology
 
 ---
