@@ -1,21 +1,28 @@
 # BroChat 🤖
 ### A Friendly, Intelligent AI Chatbot
 
-BroChat is an AI chatbot powered by Google's Gemini API. It supports intelligent conversations, maintains chat history, and provides context-aware responses through a simple web interface.
+BroChat is an AI-powered chatbot built using Google's Gemini API. It provides intelligent, context-aware responses and supports multi-turn conversations through a simple, interactive web interface.
 
 ## ✨ Features
 
-- Gemini-powered AI responses
-- Multi-turn conversations with conversation history
-- Context management (retains the latest 10 messages)
-- Custom system instructions
-- Error handling and request timeout
+- **Gemini API Integration:** Generates intelligent responses using Google's Gemini API.
+- **Multi-Turn Conversations:** Maintains conversation history and remembers previous messages.
+- **Context Management:** Retains the latest 10 message objects to manage conversation context.
+- **Custom System Prompt:** Defines BroChat's identity, personality, and response behaviour.
+- **Error Handling:** Handles API failures, invalid requests, and other errors.
+- **Request Timeout:** Prevents requests from waiting indefinitely.
+- **Interactive Interface:** Provides a simple and user-friendly chat experience.
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** HTML, CSS, JavaScript
-- **Backend:** Node.js, Express.js
-- **AI:** Google Gemini API
+| Technology | Purpose |
+|---|---|
+| HTML | Page structure |
+| CSS | User interface styling |
+| JavaScript | Frontend functionality |
+| Node.js | Backend runtime |
+| Express.js | Backend framework |
+| Google Gemini API | AI response generation |
 
 ## 📁 Project Structure
 
@@ -27,6 +34,9 @@ BroChat/
 │   └── script.js
 ├── server/
 │   └── server.js
+├── Screenshots/
+│   ├── Screenshot_1.png
+│   └── Screenshot_2.png
 ├── .env.example
 ├── .gitignore
 ├── package.json
@@ -35,18 +45,20 @@ BroChat/
 
 ## 🚀 Run Locally
 
-**1. Clone the repository**
+### 1. Clone the Repository
+
 ```bash
 git clone https://github.com/mohamedfahim18/BroChat.git
 cd BroChat
 ```
 
-**2. Install dependencies**
+### 2. Install Dependencies
+
 ```bash
 npm install
 ```
 
-**3. Configure environment variables**
+### 3. Configure Environment Variables
 
 Create a `.env` file in the root directory:
 
@@ -57,43 +69,40 @@ PORT=3000
 
 Get your API key from [Google AI Studio](https://aistudio.google.com/).
 
-**4. Start the server**
+### 4. Start the Application
+
 ```bash
 npm run dev
 ```
 
-**5. Open:** http://localhost:3000
-
-## 🔌 API Endpoints
-
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Server health check |
-| POST | `/api/test` | Test Gemini API |
-| POST | `/api/chat` | Send messages and maintain conversation history |
+Open http://localhost:3000 in your browser.
 
 ## 🧠 Conversation Management
 
-- Each conversation uses a unique ID.
-- Previous messages provide context for new responses.
-- The latest 10 message objects are retained.
-- History is stored in server memory and resets when the server restarts.
+- Each conversation is identified by a unique conversation ID.
+- Previous messages are included when generating new responses.
+- The latest 10 message objects are retained for context.
+- Conversation history is stored in server memory and resets when the server restarts.
 
 ## 🔐 Security
 
-- API keys are stored in environment variables.
-- `.env` is excluded from Git using `.gitignore`.
-- Never commit your actual API key.
+- API keys are stored using environment variables.
+- The `.env` file is excluded from Git using `.gitignore`.
+- Actual API keys are never committed to GitHub.
 
-## Screenshots:
-![BroChat Interface](Screenshot_1.png)
+## 📸 Screenshots
 
-![BroChat Conversation](Screenshot_4.png)
+### BroChat Interface
 
+![BroChat Interface](Screenshots/Screenshot_1.png)
+
+### Multi-Turn Conversation
+
+![BroChat Conversation](Screenshots/Screenshot_2.png)
 
 ## 🌐 Live Demo
 
-[BroChat – Try it here](https://brochat-hdso.onrender.com/)
+[**Try BroChat Here**](https://brochat-hdso.onrender.com/)
 
 ## 👨‍💻 Author
 
