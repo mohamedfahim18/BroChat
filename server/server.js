@@ -40,7 +40,7 @@ async function getAIResponse(messages){
     try{
         return await Promise.race([
             ai.models.generateContent({
-                model:"gemini-3.5-flash-lite",
+                model:"gemini-3.8-flash",
                 contents:messages,
                 config:{
                     systemInstruction:systemPrompt
