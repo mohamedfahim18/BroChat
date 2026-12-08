@@ -85,6 +85,11 @@ npm run dev
 - `.env` is excluded from Git using `.gitignore`.
 - Never commit your actual API key.
 
+Screenshots:
+(Screenshot_1.png)
+
+
+
 ## 🌐 Live Demo
 
 [BroChat – Try it here](https://brochat-hdso.onrender.com/)
